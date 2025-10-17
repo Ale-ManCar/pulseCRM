@@ -1,2 +1,3 @@
 # PulseCRM
-Este es el CRM Operativo para gestionar relaciones con clientes.
+
+Este es el CRM Operatibo para gestionar relaciones con clientes.
